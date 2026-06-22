@@ -8,7 +8,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Set version
         id: version
@@ -41,7 +41,7 @@ jobs:
         continue-on-error: true
 
       - name: Re-checkout after Trivy
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Package Helm chart
         run: |
